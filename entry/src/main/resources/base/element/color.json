@@ -1,0 +1,76 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_primary",
+      "value": "#333333"
+    },
+    {
+      "name": "text_light_gray",
+      "value": "#9CA3AF"
+    },
+    {
+      "name": "text_white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "text_tag",
+      "value": "#1B1D20"
+    },
+    {
+      "name": "accent",
+      "value": "#6221BE"
+    },
+    {
+      "name": "background_default",
+      "value": "#FAF9F8"
+    },
+    {
+      "name": "background_white",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "background_tag",
+      "value": "#E6E6FA"
+    },
+    {
+      "name": "brand_secondary",
+      "value": "#F2F2FF"
+    },
+    {
+      "name": "icon_default",
+      "value": "#000000"
+    },
+    {
+      "name": "icon_secondary",
+      "value": "#848484"
+    },
+    {
+      "name": "icon_disable",
+      "value": "#CCCCCC"
+    },
+    {
+      "name": "line_default",
+      "value": "#D5D5D5"
+    },
+    {
+      "name": "line_black",
+      "value": "#000000"
+    },
+    {
+      "name": "line_frame",
+      "value": "#E9E9E9"
+    },
+    {
+      "name": "tab_bar",
+      "value": "#F8F8F8"
+    },
+    {
+      "name": "tag",
+      "value": "#F8F8F8"
+    }
+  ]
+}

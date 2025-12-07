@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/steve/huawei/key2/food_yummy.cer",
+          "keyAlias": "yummy",
+          "keyPassword": "0000001E2D8965734C20A080A4B116BBD33CFA3E1BCCFAECE5BABE4FE189DC00DE2BD6DC02F19CD8F5074621E94D",
+          "profile": "/Users/steve/huawei/key2/yummy_profileRelease.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/steve/huawei/key2/yummy.p12",
+          "storePassword": "0000001ED89A45E57DA86335373166573DA6BC35F2674CC36940016920473E5A09C8BCF1E8685168C1955673DBB6"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.1(21)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
